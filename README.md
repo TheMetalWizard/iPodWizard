@@ -1,7 +1,7 @@
 # iPodWizard
 Originally created in 2004, iPW is an iPod firmware modification utility which allows you to customize the Stock OS of Clickwheel based iPods. From themes which modify the graphics to low level modifications of the firmware itself, it has long been an essential tool in the iPod modding scene.
 
-# Paused 12th Dec 2026
+# Paused 1st Dec 2026
 I have paused work on iPodWizard for the time being. I'm very excited for the future slop we will witness when somebody picks up the baton. Since sarcasm doesn't translate, there it is.
 
 I'm fed up with the current state of iPod CFW's and slop in the iPod and retro tech communities. It's no coincidence there's over 1,000x more activity in terms of new software in these communities.
