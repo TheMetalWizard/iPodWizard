@@ -1,6 +1,17 @@
 # iPodWizard
 Originally created in 2004, iPW is an iPod firmware modification utility which allows you to customize the Stock OS of Clickwheel based iPods. From themes which modify the graphics to low level modifications of the firmware itself, it has long been an essential tool in the iPod modding scene.
 
+# Paused 12th Dec 2026
+I have paused work on iPodWizard for the time being. I'm very excited for the future slop we will witness when somebody picks up the baton. Since sarcasm doesn't translate, there it is.
+
+I'm fed up with the current state of iPod CFW's and slop in the iPod and retro tech communities. It's no coincidence there's over 1,000x more activity in terms of new software in these communities.
+
+I believed iPodWizard was different in some kind of way. It's not a CFW tool, it's a firmware editor. Its effects on the firmware comes down entirely to the user to research, learn, and modify at exclusively the user's abilities. Instead, we see single-purpose CFW's designed entirely from ripping off other peoples work, unnecessarily forking existing projects like RockBox, and the research of AI prompting with no actual effort from a developer. In my current AI disclosure statement, I wrote it in good faith that the program wouldn't be slop, that I have actually tested it, using modifications I have extensively tested both recently and years ago when I originally wrote the modifications. Functionally, iPodWizard remains the same program, while adding more information to make modifications easier to understand and create, while making the user experience at least slightly better. Now, it's lumped together as yet another AI slop piece, and I don't want to have anything to do with that pile.
+
+CFW's have and always will be risky, and they are the latest trend in this community I used to call home. I have seen my own friends have their iPods completely bricked, losing hundreds of dollars of investment into technology that I have a true passion for. While iPodWizard is not a CFW, it falls into the same pile to uneducated users who want to straw man a comparison.
+
+I've seen folks call me a hypocrite for calling CFW's for using AI to build iPodWizard. To stick to my word, beliefs, and real love towards this old MP3 player, I'm pausing the project.
+
 ## How to run iPodWizard
 1. Download the program from the releases tab
 2. Extract all files
