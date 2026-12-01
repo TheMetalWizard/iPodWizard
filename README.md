@@ -10,7 +10,7 @@ I believed iPodWizard was different in some kind of way. It's not a CFW tool, it
 
 CFW's have and always will be risky, and they are the latest trend in this community I used to call home. I have seen my own friends have their iPods completely bricked, losing hundreds of dollars of investment into technology that I have a true passion for. While iPodWizard is not a CFW, it falls into the same pile to uneducated users who want to straw man a comparison.
 
-I've seen folks call me a hypocrite for calling CFW's for using AI to build iPodWizard. To stick to my word, beliefs, and real love towards this old MP3 player, I'm pausing the project.
+I've seen folks call me a hypocrite for calling CFW's slop when they brick an iPod, while also using AI to build iPodWizard. To stick to my word, beliefs, and real love towards this old MP3 player, I'm pausing the project.
 
 ## How to run iPodWizard
 1. Download the program from the releases tab
